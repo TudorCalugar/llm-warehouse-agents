@@ -214,10 +214,10 @@ multi-agent-bigdata-sql/
 
 ## 7. Current Status Tracker
 
-* **Current Step:** **Pasul 1.2** — Crearea `requirements.txt`, instalarea dependențelor de bază (`duckdb`, `pyarrow`, `langgraph`, `qdrant-client`, `rank-bm25`, `streamlit`) și configurarea fișierului `.env`.
+* **Current Step:** **Pasul 1.3** — Configurare DuckDB + descărcare și pregătire eșantion date (BIRD-SQL & NYC TLC Parquet).
 * **Checklist:**
   * [x] **Pasul 1.1:** Structură foldere, `.venv`, `.gitignore` și inițializare GitHub (`llm-warehouse-agents`)
-  * [ ] **Pasul 1.2:** Instalare dependențe (`requirements.txt`) și configurare chei API (`.env`)
+  * [x] **Pasul 1.2:** Instalare dependențe (`requirements.txt`) și configurare chei API (`.env`)
   * [ ] **Pasul 1.3:** Configurare DuckDB + descărcare eșantion date (BIRD-SQL & NYC TLC Parquet)
   * [ ] **Pasul 2.1:** Indexare metadate schemă + căutare lexicală BM25
   * [ ] **Pasul 2.2:** Căutare semantică (Dense Embeddings + Qdrant) + Hybrid Search (RRF)
@@ -229,3 +229,4 @@ multi-agent-bigdata-sql/
   * [ ] **Pasul 4.2:** Benchmark comparativ (Multi-Agent vs. Baseline) + Docker
 * **Completed Log:**
   * `2026-12-15` — **Pasul 1.1 finalizat:** Structura proiectului `llm-warehouse-agents`, mediul virtual `.venv`, `.gitignore` și documentația inițială.
+  * `2026-12-15` — **Pasul 1.2 finalizat:** Instalare `requirements.txt`, configurare `.env` (`qwen/qwen3.8-27b`) / `.env.example` și validare conexiune DuckDB + Groq LLM.
